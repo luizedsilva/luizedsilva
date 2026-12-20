@@ -43,7 +43,7 @@ compilado para WebAssembly.
 [Ler o livro](https://luizedsilva.github.io/livro-pl/) ·
 [Repositório](https://github.com/luizedsilva/livro-pl)
 
-### [Teoria de Linguagens e Compiladores](https://luizedsilva.github.io/livro-tlc/)
+### [Teoria de Linguagens e Compiladores](https://luizedsilva.github.io/livro-ltc/)
 *Da teoria à construção de um compilador para a linguagem Simples*
 
 Das linguagens formais e dos autômatos às análises léxica, sintática e semântica e à
@@ -51,8 +51,8 @@ geração de código: o livro constrói, passo a passo, um compilador para a lin
 Simples e a máquina virtual MVS que executa o código gerado. Os simuladores estão
 reunidos no [simtlc](https://luizedsilva.github.io/simtlc/).
 
-[Ler o livro](https://luizedsilva.github.io/livro-tlc/) ·
-[Repositório](https://github.com/luizedsilva/livro-tlc)
+[Ler o livro](https://luizedsilva.github.io/livro-ltc/) ·
+[Repositório](https://github.com/luizedsilva/livro-ltc)
 
 ### [Processamento Digital de Imagens](https://luizedsilva.github.io/livro-pdi/)
 *Uma abordagem interativa com P5.js*
