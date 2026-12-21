@@ -10,6 +10,8 @@ executáveis e simuladores interativos no próprio texto, além das versões em 
 ### [Algoritmos](https://luizedsilva.github.io/livro-alg/)
 *Uma abordagem interativa com a linguagem Simples*
 
+![](https://github.com/luizedsilva/livro-alg/blob/main/capa-livro-alg/exportacao/frente-300dpi.png))
+
 Introdução aos algoritmos e à programação: do computador simplificado e dos algoritmos
 estruturados às variáveis, expressões, estruturas de condição e de repetição, vetores,
 matrizes, registros, modularização, ordenação e arquivos. Os programas são escritos na
