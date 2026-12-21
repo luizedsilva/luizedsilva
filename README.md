@@ -8,9 +8,10 @@ executáveis e simuladores interativos no próprio texto, além das versões em 
 ## Livros
 
 ### [Algoritmos](https://luizedsilva.github.io/livro-alg/)
-*Uma abordagem interativa com a linguagem Simples*
 
-![](https://github.com/luizedsilva/livro-alg/blob/main/capa-livro-alg/exportacao/frente-300dpi.png))
+<a href="https://luizedsilva.github.io/livro-alg/"><img src="https://raw.githubusercontent.com/luizedsilva/livro-alg/main/capa-livro-alg/exportacao/frente-300dpi.png" alt="Capa do livro" width="130" align="left"></a>
+
+*Uma abordagem interativa com a linguagem Simples*
 
 Introdução aos algoritmos e à programação: do computador simplificado e dos algoritmos
 estruturados às variáveis, expressões, estruturas de condição e de repetição, vetores,
@@ -21,7 +22,12 @@ linguagem Simples e podem ser executados e depurados na própria página, com o
 [Ler o livro](https://luizedsilva.github.io/livro-alg/) ·
 [Repositório](https://github.com/luizedsilva/livro-alg)
 
+<br clear="left">
+
 ### [Estruturas de Dados](https://luizedsilva.github.io/livro-ed/)
+
+<a href="https://luizedsilva.github.io/livro-ed/"><img src="https://raw.githubusercontent.com/luizedsilva/livro-ed/main/capa-livro-ed/exportacao/frente-300dpi.png" alt="Capa do livro" width="130" align="left"></a>
+
 *Uma abordagem interativa com código em C e Java*
 
 Tipos abstratos de dados, matrizes, pilhas, filas, recursão e listas; árvores e
@@ -33,7 +39,12 @@ operação passo a passo, e um apêndice traz as versões em Java.
 [Ler o livro](https://luizedsilva.github.io/livro-ed/) ·
 [Repositório](https://github.com/luizedsilva/livro-ed)
 
+<br clear="left">
+
 ### [Programação Lógica com Prolog](https://luizedsilva.github.io/livro-pl/)
+
+<a href="https://luizedsilva.github.io/livro-pl/"><img src="https://raw.githubusercontent.com/luizedsilva/livro-pl/main/capa-livro-prolog/exportacao/frente-300dpi.png" alt="Capa do livro" width="130" align="left"></a>
+
 *Uma abordagem interativa*
 
 Da lógica proposicional e de predicados e do princípio da resolução à programação em
@@ -45,7 +56,12 @@ compilado para WebAssembly.
 [Ler o livro](https://luizedsilva.github.io/livro-pl/) ·
 [Repositório](https://github.com/luizedsilva/livro-pl)
 
+<br clear="left">
+
 ### [Teoria de Linguagens e Compiladores](https://luizedsilva.github.io/livro-ltc/)
+
+<a href="https://luizedsilva.github.io/livro-ltc/"><img src="https://raw.githubusercontent.com/luizedsilva/livro-ltc/main/capa-livro-ltc/exportacao/frente-300dpi.png" alt="Capa do livro" width="130" align="left"></a>
+
 *Da teoria à construção de um compilador para a linguagem Simples*
 
 Das linguagens formais e dos autômatos às análises léxica, sintática e semântica e à
@@ -56,7 +72,12 @@ reunidos no [simtlc](https://luizedsilva.github.io/simtlc/).
 [Ler o livro](https://luizedsilva.github.io/livro-ltc/) ·
 [Repositório](https://github.com/luizedsilva/livro-ltc)
 
+<br clear="left">
+
 ### [Processamento Digital de Imagens](https://luizedsilva.github.io/livro-pdi/)
+
+<a href="https://luizedsilva.github.io/livro-pdi/"><img src="https://raw.githubusercontent.com/luizedsilva/livro-pdi/main/capa-livro-pdi/exportacao/frente-300dpi.png" alt="Capa do livro" width="130" align="left"></a>
+
 *Uma abordagem interativa com P5.js*
 
 Amostragem e quantização, melhoramento de imagens, transformada de Fourier, cor,
@@ -65,6 +86,8 @@ exemplos interativos em p5.js, gráficos do GeoGebra e um capítulo sobre o Open
 
 [Ler o livro](https://luizedsilva.github.io/livro-pdi/) ·
 [Repositório](https://github.com/luizedsilva/livro-pdi)
+
+<br clear="left">
 
 ## Licença
 
