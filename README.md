@@ -20,7 +20,7 @@ linguagem Simples e podem ser executados e depurados na própria página, com o
 [jswi](https://luizedsilva.github.io/jswi/).
 
 [Ler o livro](https://luizedsilva.github.io/livro-alg/) ·
-[Repositório](https://github.com/luizedsilva/livro-alg) . 
+[Repositório](https://github.com/luizedsilva/livro-alg) · 
 [Slides](https://luizedsilva.github.io/livro-alg/slides/)
 
 <br clear="left">
@@ -55,7 +55,8 @@ processamento de linguagem natural. Os exemplos rodam na página, com o SWI-Prol
 compilado para WebAssembly.
 
 [Ler o livro](https://luizedsilva.github.io/livro-pl/) ·
-[Repositório](https://github.com/luizedsilva/livro-pl)
+[Repositório](https://github.com/luizedsilva/livro-pl) · 
+[Slides](https://luizedsilva.github.io/livro-pl/slides/)
 
 <br clear="left">
 
@@ -71,7 +72,8 @@ Simples e a máquina virtual MVS que executa o código gerado. Os simuladores es
 reunidos no [simtlc](https://luizedsilva.github.io/simtlc/).
 
 [Ler o livro](https://luizedsilva.github.io/livro-ltc/) ·
-[Repositório](https://github.com/luizedsilva/livro-ltc)
+[Repositório](https://github.com/luizedsilva/livro-ltc) · 
+[Slides](https://luizedsilva.github.io/livro-ltc/slides/)
 
 <br clear="left">
 
@@ -86,7 +88,8 @@ compressão, morfologia matemática, segmentação, representação e interpreta
 exemplos interativos em p5.js, gráficos do GeoGebra e um capítulo sobre o OpenCV.
 
 [Ler o livro](https://luizedsilva.github.io/livro-pdi/) ·
-[Repositório](https://github.com/luizedsilva/livro-pdi)
+[Repositório](https://github.com/luizedsilva/livro-pdi) · 
+[Slides](https://luizedsilva.github.io/livro-pdi/slides)
 
 <br clear="left">
 
