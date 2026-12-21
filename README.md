@@ -21,6 +21,7 @@ linguagem Simples e podem ser executados e depurados na própria página, com o
 
 [Ler o livro](https://luizedsilva.github.io/livro-alg/) ·
 [Repositório](https://github.com/luizedsilva/livro-alg)
+[Slides](https://luizedsilva.github.io/livro-alg/slides/)
 
 <br clear="left">
 
