@@ -38,7 +38,8 @@ espalhamento. Os programas em C rodam no navegador, os simuladores mostram cada
 operação passo a passo, e um apêndice traz as versões em Java.
 
 [Ler o livro](https://luizedsilva.github.io/livro-ed/) ·
-[Repositório](https://github.com/luizedsilva/livro-ed)
+[Repositório](https://github.com/luizedsilva/livro-ed) ·
+[Slides](https://luizedsilva.github.io/livro-ed/slides/)
 
 <br clear="left">
 
